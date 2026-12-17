@@ -24,7 +24,7 @@ print('you chose:', maximum)
 num = random.randint(1, maximum)
 score = maximum
 guessed_corectly = False
-while not guessed_corectly and score<0:
+while not guessed_corectly and score>0:
     print('Current Score:', score)
     message = f'pick a number between 1-{maximum}: '
     guess = intinput(message)
