@@ -31,7 +31,7 @@ while not guessed_corectly and score>0:
     while 1>guess or guess>maximum:
         print(f'input must be between 1-{maximum}')
         guess = intinput(message)
-    diff = guess - num
+    diff = num - guess
     if diff == 0:
         guessed_corectly = True
         break
