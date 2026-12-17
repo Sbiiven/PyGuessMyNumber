@@ -48,6 +48,7 @@ while not guessed_corectly and score<0:
 if guessed_corectly:
     print('Correct, the number was', num)
     print('Score:', score)
+    print('Try to beat that')
 else:
     print('Sorry, but the number was', num)
     print('Try Again')
