@@ -1,3 +1,5 @@
+import random
+
 def intinput(message):
     result = input(message)
     while not result.isdigit() or int(result)%1>0:
