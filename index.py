@@ -23,3 +23,31 @@ match choose:
 print('you chose:', maximum)
 num = random.randint(1, maximum)
 score = maximum
+guessed_corectly = False
+while not guessed_corectly and score<0:
+    print('Current Score:', score)
+    message = f'pick a number between 1-{maximum}: '
+    guess = intinput(message)
+    while 1>guess or guess>maximum:
+        print(f'input must be between 1-{maximum}')
+        guess = intinput(message)
+    diff = guess - num
+    if diff == 0:
+        guessed_corectly = True
+        break
+    else:
+        if abs(diff) < 3:
+            print('you\'re a bit off.')
+        elif abs(diff) > maximum*0.5:
+            print('you\'re way off.')
+        if diff < 0:
+            print('you need to go lower.')
+        else:
+            print('you need to go lower.')
+        score -= 1
+if guessed_corectly:
+    print('Correct, the number was', num)
+    print('Score:', score)
+else:
+    print('Sorry, but the number was', num)
+    print('Try Again')
