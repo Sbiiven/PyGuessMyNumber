@@ -20,4 +20,4 @@ match choose:
         maximum = 50
     case 4:
         maximum = 100
-print(maximum)
+print('you chose:', maximum)
