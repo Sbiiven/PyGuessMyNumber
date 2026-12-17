@@ -14,15 +14,18 @@ while 1>choose or choose>4:
 match choose:
     case 1:
         maximum = 10
+        score   = 15
     case 2:
         maximum = 20
+        score   = 20
     case 3:
         maximum = 50
+        score   = 25
     case 4:
         maximum = 100
+        score   = 30
 print('you chose:', maximum)
 num = random.randint(1, maximum)
-score = maximum
 guessed_corectly = False
 while not guessed_corectly and score>0:
     print('Current Score:', score)
