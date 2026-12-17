@@ -21,3 +21,5 @@ match choose:
     case 4:
         maximum = 100
 print('you chose:', maximum)
+num = random.randint(1, maximum)
+score = maximum
