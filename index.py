@@ -38,7 +38,7 @@ while not guessed_corectly and score>0:
     else:
         if abs(diff) < 3:
             print('you\'re a bit off.')
-        elif abs(diff) > maximum*0.5:
+        elif abs(diff) > maximum*0.4:
             print('you\'re way off.')
         if diff < 0:
             print('you need to go lower.')
