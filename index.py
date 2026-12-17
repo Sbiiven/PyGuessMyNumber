@@ -43,6 +43,7 @@ while not guessed_corectly and score>0:
         if diff < 0:
             print('you need to go lower.')
         else:
+            print('you need to go higher.')
         score -= 1
 if guessed_corectly:
     print('Correct, the number was', num)
