@@ -66,3 +66,4 @@ while play_again:
         print('Sorry, but the number was', num)
         print('Try Again')
     play_again = input('Play again? [y/N]:').lower() != 'y'
+print('Thanks For Playing!!')
